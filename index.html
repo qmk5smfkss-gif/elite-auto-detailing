@@ -4,382 +4,237 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Premium car detailing website template.">
-<title>ELITE | Car Detailing</title>
-
+<title>Drive in Style | Premium Car Detailing</title>
+<meta name="description" content="Premium mobile car detailing. Bring your vehicle back to life with Drive in Style.">
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+:root {
+  --gold: #d6ad63;
+  --black: #090909;
+  --panel: #151515;
+  --white: #f5f3ee;
+  --muted: #aaa49a;
 }
-
-html { scroll-behavior: smooth; }
-
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
 body {
-  background: #090909;
-  color: #fff;
-  font-family: Arial, sans-serif;
-  line-height: 1.6;
+  background:var(--black);
+  color:var(--white);
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.6;
 }
-
+a {text-decoration:none;color:inherit}
 header {
-  height: 85px;
-  padding: 0 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: #090909;
-  border-bottom: 1px solid #252525;
-  position: sticky;
-  top: 0;
-  z-index: 10;
+  height:82px;padding:0 8%;
+  display:flex;align-items:center;justify-content:space-between;
+  border-bottom:1px solid #252525;
+  position:sticky;top:0;background:#090909ee;
+  backdrop-filter:blur(12px);z-index:10;
 }
-
-.logo {
-  font-size: 27px;
-  font-weight: 900;
-  letter-spacing: 5px;
-}
-
-nav {
-  display: flex;
-  gap: 28px;
-}
-
-nav a {
-  color: #ddd;
-  text-decoration: none;
-  font-size: 14px;
-}
-
-nav a:hover { color: white; }
-
-.hero {
-  min-height: 650px;
-  display: flex;
-  align-items: center;
-  padding: 80px 10%;
-  background:
-    linear-gradient(90deg, #080808 5%, #080808bb 60%, #08080822),
-    url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=85")
-    center/cover;
-}
-
-.hero-content { max-width: 650px; }
-
-.eyebrow {
-  color: #aaa;
-  letter-spacing: 5px;
-  font-size: 12px;
-  font-weight: bold;
-}
-
-h1 {
-  font-size: clamp(55px, 9vw, 100px);
-  line-height: 1;
-  margin: 25px 0;
-}
-
-.hero p {
-  color: #ccc;
-  font-size: 18px;
-  max-width: 480px;
-}
-
+.logo {font-size:23px;font-weight:800;letter-spacing:2px}
+.logo span {color:var(--gold)}
+nav {display:flex;gap:30px;align-items:center}
+nav a {font-size:13px;color:#ccc;transition:.2s}
+nav a:hover {color:var(--gold)}
 .btn {
-  display: inline-block;
-  padding: 15px 30px;
-  background: white;
-  color: black;
-  text-decoration: none;
-  font-weight: bold;
-  margin-top: 30px;
-  transition: .3s;
+  display:inline-block;padding:14px 23px;
+  background:var(--gold);color:#111;
+  font-weight:800;font-size:12px;letter-spacing:1px;
+  border-radius:3px;transition:.25s;
 }
-
-.btn:hover {
-  background: #bbb;
-  transform: translateY(-3px);
+.btn:hover {transform:translateY(-3px);background:#edc77f}
+.hero {
+  min-height:690px;display:flex;align-items:center;
+  padding:90px 10%;
+  background:linear-gradient(90deg,#080808 5%,#080808e8 45%,#08080850 100%),
+  url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=2000&q=85') center/cover;
 }
-
-section { padding: 90px 10%; }
-
-.section-heading {
-  font-size: 42px;
-  margin-bottom: 12px;
+.hero-content {max-width:650px}
+.tag {
+  color:var(--gold);font-size:12px;font-weight:bold;
+  letter-spacing:4px;text-transform:uppercase;
 }
-
-.section-description {
-  color: #999;
-  margin-bottom: 40px;
+h1 {font-size:clamp(48px,7vw,83px);line-height:1.04;margin:24px 0}
+h1 span {color:var(--gold)}
+.hero p {color:#c5c2bd;font-size:17px;max-width:500px;margin-bottom:32px}
+.hero-buttons {display:flex;gap:15px;flex-wrap:wrap}
+.btn-outline {
+  border:1px solid #777;padding:13px 23px;
+  font-size:12px;font-weight:bold;letter-spacing:1px;
 }
-
+.btn-outline:hover {border-color:var(--gold);color:var(--gold)}
+section {padding:100px 10%}
+.section-heading {text-align:center;margin-bottom:55px}
+.section-heading h2 {font-size:38px;margin:12px 0}
+.section-heading p {color:var(--muted)}
 .services {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
 }
-
 .service {
-  background: #151515;
-  border: 1px solid #292929;
-  transition: .3s;
-  overflow: hidden;
+  background:var(--panel);border:1px solid #282828;
+  padding:32px 27px;transition:.3s;
 }
-
-.service:hover { transform: translateY(-5px); }
-
-.service img {
-  width: 100%;
-  height: 230px;
-  object-fit: cover;
+.service:hover {transform:translateY(-7px);border-color:var(--gold)}
+.service .number {color:var(--gold);font-size:13px;letter-spacing:2px}
+.service h3 {font-size:22px;margin:20px 0 12px}
+.service p {color:var(--muted);font-size:14px}
+.service a {display:inline-block;margin-top:22px;color:var(--gold);font-size:12px;font-weight:bold}
+.about {
+  background:#111;
+  display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center;
 }
-
-.service-content { padding: 25px; }
-
-.service h3 {
-  font-size: 21px;
-  margin-bottom: 12px;
+.about-image {
+  min-height:390px;
+  background:url('https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=1100&q=85') center/cover;
 }
-
-.service p { color: #aaa; }
-
-.why {
-  background: #111;
-  text-align: center;
+.about h2 {font-size:40px;line-height:1.2;margin:15px 0 22px}
+.about p {color:var(--muted);margin-bottom:20px}
+.features {display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+.feature {border-left:2px solid var(--gold);padding-left:13px;font-size:14px}
+.feature strong {display:block;color:var(--white)}
+.feature small {color:var(--muted)}
+.quote {
+  text-align:center;
+  background:linear-gradient(#090909d9,#090909e8),
+  url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=85') center/cover;
 }
-
-.features {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 35px;
-  margin-top: 45px;
+.quote h2 {font-size:clamp(32px,5vw,52px);margin:15px 0}
+.quote p {color:#bbb;margin:0 auto 30px;max-width:550px}
+.contact-grid {
+  display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
 }
-
-.feature {
-  padding: 25px;
-  border: 1px solid #333;
+.contact-card {
+  padding:28px;background:var(--panel);
+  border:1px solid #292929;text-align:center;
 }
-
-.feature h3 { margin-bottom: 12px; }
-.feature p { color: #999; }
-
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-}
-
-.gallery-grid img {
-  width: 100%;
-  height: 280px;
-  object-fit: cover;
-}
-
-.contact {
-  background: #111;
-  text-align: center;
-}
-
-.contact p {
-  color: #aaa;
-  margin-top: 15px;
-}
-
-.contact-details {
-  max-width: 500px;
-  margin: 35px auto 0;
-  border: 1px solid #333;
-  padding: 25px;
-  color: #aaa;
-}
-
-.template-note {
-  text-align: center;
-  padding: 12px;
-  color: #888;
-  background: #161616;
-  font-size: 12px;
-}
-
+.contact-card h3 {color:var(--gold);margin-bottom:10px}
+.contact-card p {font-size:14px;color:var(--muted)}
 footer {
-  padding: 30px;
-  text-align: center;
-  color: #777;
-  border-top: 1px solid #292929;
-  font-size: 13px;
+  padding:35px 10%;border-top:1px solid #252525;
+  display:flex;justify-content:space-between;gap:20px;
+  color:var(--muted);font-size:12px;flex-wrap:wrap;
 }
-
-@media(max-width: 750px) {
-  header { padding: 0 5%; }
-  nav { gap: 12px; }
-  nav a { font-size: 12px; }
-  .services, .features { grid-template-columns: 1fr; }
-  .gallery-grid { grid-template-columns: 1fr; }
-  section { padding: 65px 7%; }
-  .hero { min-height: 550px; padding: 60px 7%; }
-  .section-heading { font-size: 34px; }
+footer span {color:var(--gold)}
+@media(max-width:800px) {
+  header {padding:0 5%;height:auto;min-height:75px;flex-wrap:wrap}
+  nav {width:100%;justify-content:center;gap:17px;padding:10px 0 15px;flex-wrap:wrap}
+  nav a {font-size:11px}
+  header .btn {padding:10px;font-size:10px}
+  .hero {min-height:600px;padding:75px 7%}
+  section {padding:75px 7%}
+  .services,.contact-grid {grid-template-columns:1fr}
+  .about {grid-template-columns:1fr;gap:35px}
+  .about-image {min-height:260px}
+  .about h2 {font-size:34px}
+  footer {padding:30px 7%}
 }
 </style>
 </head>
-
 <body>
 
-<div class="template-note">
-  DEMONSTRATION WEBSITE TEMPLATE — BUSINESS DETAILS TO BE ADDED
-</div>
-
 <header>
-  <div class="logo">ELITE.</div>
+  <a class="logo" href="#">DRIVE <span>IN STYLE.</span></a>
   <nav>
-    <a href="#services">Services</a>
-    <a href="#gallery">Gallery</a>
-    <a href="#why">About</a>
-    <a href="#contact">Contact</a>
+    <a href="#home">HOME</a>
+    <a href="#services">SERVICES</a>
+    <a href="#about">ABOUT</a>
+    <a href="#contact">CONTACT</a>
   </nav>
+  <a class="btn" href="mailto:hello@eliteautodetailing.co.uk?subject=Request%20a%20Quote">GET A QUOTE</a>
 </header>
 
 <main>
-
-<div class="hero">
+<div class="hero" id="home">
   <div class="hero-content">
-    <div class="eyebrow">PREMIUM CAR DETAILING</div>
-    <h1>DRIVE IN STYLE.</h1>
-    <p>
-      Every detail matters. Explore premium vehicle
-      detailing services designed to give your car
-      the care and attention it deserves.
-    </p>
-    <a class="btn" href="#services">EXPLORE SERVICES</a>
+    <div class="tag">Premium Mobile Car Detailing</div>
+    <h1>MORE THAN A CLEAN.<br><span>A STATEMENT.</span></h1>
+    <p>Exceptional car care. Professional detailing. A finish that makes every journey feel special.</p>
+    <div class="hero-buttons">
+      <a class="btn" href="mailto:hello@eliteautodetailing.co.uk?subject=Request%20a%20Quote">REQUEST A QUOTE ↗</a>
+      <a class="btn-outline" href="#services">EXPLORE SERVICES</a>
+    </div>
   </div>
 </div>
 
 <section id="services">
-  <h2 class="section-heading">OUR SERVICES.</h2>
-  <p class="section-description">
-    Find the right detailing service for your vehicle.
-  </p>
-
+  <div class="section-heading">
+    <div class="tag">What We Do</div>
+    <h2>THE DETAILING EXPERIENCE</h2>
+    <p>Care, precision and attention to every detail.</p>
+  </div>
   <div class="services">
-
-    <article class="service">
-      <img
-        src="https://images.unsplash.com/photo-1607860108855-64b2f7e7c5c9?auto=format&fit=crop&w=900&q=85"
-        alt="Car exterior detailing">
-      <div class="service-content">
-        <h3>Exterior Detailing</h3>
-        <p>
-          Professional exterior cleaning and finishing,
-          with attention to every detail.
-        </p>
-      </div>
-    </article>
-
-    <article class="service">
-      <img
-        src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85"
-        alt="Luxury vehicle">
-      <div class="service-content">
-        <h3>Interior Detailing</h3>
-        <p>
-          Detailed interior cleaning and fresh finishes
-          for a comfortable driving experience.
-        </p>
-      </div>
-    </article>
-
-    <article class="service">
-      <img
-        src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=85"
-        alt="Car detailing">
-      <div class="service-content">
-        <h3>Full Detailing</h3>
-        <p>
-          A complete interior and exterior detailing
-          package for your vehicle.
-        </p>
-      </div>
-    </article>
-
-  </div>
-</section>
-
-<section id="gallery">
-  <h2 class="section-heading">THE DETAIL.</h2>
-  <p class="section-description">
-    A visual showcase of automotive style.
-  </p>
-
-  <div class="gallery-grid">
-    <img
-      src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1000&q=85"
-      alt="Car photography">
-    <img
-      src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=85"
-      alt="Sports car photography">
-    <img
-      src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1000&q=85"
-      alt="Automotive photography">
-    <img
-      src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1000&q=85"
-      alt="Performance car">
-  </div>
-</section>
-
-<section class="why" id="why">
-  <h2 class="section-heading">WHY CHOOSE US?</h2>
-  <p class="section-description">
-    The values behind a premium detailing experience.
-  </p>
-
-  <div class="features">
-    <div class="feature">
-      <h3>Attention to Detail</h3>
-      <p>
-        Every part of your vehicle deserves careful attention.
-      </p>
+    <div class="service">
+      <div class="number">01 / EXTERIOR</div>
+      <h3>Exterior Detailing</h3>
+      <p>Give your vehicle a fresh, clean appearance with professional exterior care.</p>
+      <a href="mailto:hello@eliteautodetailing.co.uk?subject=Exterior%20Detailing%20Enquiry">ENQUIRE ↗</a>
     </div>
-
-    <div class="feature">
-      <h3>Quality First</h3>
-      <p>
-        A focus on quality and care throughout the process.
-      </p>
+    <div class="service">
+      <div class="number">02 / INTERIOR</div>
+      <h3>Interior Detailing</h3>
+      <p>Refresh your cabin with careful cleaning and attention to the smallest details.</p>
+      <a href="mailto:hello@eliteautodetailing.co.uk?subject=Interior%20Detailing%20Enquiry">ENQUIRE ↗</a>
     </div>
-
-    <div class="feature">
-      <h3>Customer Focus</h3>
-      <p>
-        Clear communication and a professional experience.
-      </p>
+    <div class="service">
+      <div class="number">03 / COMPLETE</div>
+      <h3>Full Detailing</h3>
+      <p>A complete vehicle refresh, combining interior and exterior detailing.</p>
+      <a href="mailto:hello@eliteautodetailing.co.uk?subject=Full%20Detailing%20Enquiry">ENQUIRE ↗</a>
     </div>
   </div>
 </section>
 
-<section class="contact" id="contact">
-  <h2 class="section-heading">LET'S TALK.</h2>
-  <p>
-    Interested in a detailing service?
-    Contact the business to request a quote.
-  </p>
-
-  <div class="contact-details">
-    <p>Phone: [Add business phone]</p>
-    <p>Email: [Add business email]</p>
-    <p>Location: [Add business location]</p>
-    <p>Opening hours: [Add business hours]</p>
+<section class="about" id="about">
+  <div class="about-image"></div>
+  <div>
+    <div class="tag">The Difference</div>
+    <h2>EVERY DETAIL<br>MATTERS.</h2>
+    <p>Your vehicle deserves more than an ordinary wash. We focus on quality, precision and giving every car the attention it deserves.</p>
+    <div class="features">
+      <div class="feature"><strong>Professional Care</strong><small>Attention to detail</small></div>
+      <div class="feature"><strong>Mobile Service</strong><small>Convenience at your location</small></div>
+      <div class="feature"><strong>Quality Finish</strong><small>Careful detailing</small></div>
+      <div class="feature"><strong>Customer Focus</strong><small>Service built around you</small></div>
+    </div>
   </div>
-
-  <a class="btn" href="mailto:YOUR-EMAIL@example.com?subject=Car%20Detailing%20Enquiry">
-    REQUEST A QUOTE
-  </a>
 </section>
 
+<section class="quote">
+  <div class="tag">Your Car. Your Standard.</div>
+  <h2>READY FOR A FRESH START?</h2>
+  <p>Get in touch today and tell us what your vehicle needs. We'll help you find the right detailing service.</p>
+  <a class="btn" href="mailto:hello@eliteautodetailing.co.uk?subject=Request%20a%20Quote&body=Hello,%0A%0AI would like to request a quote.%0A%0AVehicle:%0AService required:%0ALocation:%0A%0AThank you.">REQUEST YOUR QUOTE ↗</a>
+</section>
+
+<section id="contact">
+  <div class="section-heading">
+    <div class="tag">Get In Touch</div>
+    <h2>LET'S TALK DETAILS.</h2>
+    <p>Have a question or want to book? Contact us.</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-card">
+      <h3>CALL / WHATSAPP</h3>
+      <p>07700 900 417</p>
+      <a class="service-link" href="https://wa.me/447700900417">Message us ↗</a>
+    </div>
+    <div class="contact-card">
+      <h3>EMAIL</h3>
+      <p>hello@eliteautodetailing.co.uk</p>
+      <a href="mailto:hello@eliteautodetailing.co.uk">Email us ↗</a>
+    </div>
+    <div class="contact-card">
+      <h3>OUR STUDIO</h3>
+      <p>Unit 7, Kestrel Court Trade Park</p>
+      <p>Mobile service within 25 miles</p>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer>
-  ELITE. · DEMONSTRATION WEBSITE TEMPLATE
+  <div class="logo">DRIVE <span>IN STYLE.</span></div>
+  <div>© 2026 Drive in Style. All rights reserved.</div>
+  <div>DETAILING WITH <span>PURPOSE.</span></div>
 </footer>
 
 </body>
