@@ -2,183 +2,385 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Elite Auto Detailing</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Premium car detailing website template.">
+<title>ELITE | Car Detailing</title>
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    body {
-      font-family: Arial, sans-serif;
-      background: #101010;
-      color: white;
-    }
+html { scroll-behavior: smooth; }
 
-    header {
-      padding: 25px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: #080808;
-    }
+body {
+  background: #090909;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
 
-    header h2 {
-      letter-spacing: 3px;
-    }
+header {
+  height: 85px;
+  padding: 0 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #090909;
+  border-bottom: 1px solid #252525;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
 
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 20px;
-    }
+.logo {
+  font-size: 27px;
+  font-weight: 900;
+  letter-spacing: 5px;
+}
 
-    .hero {
-      min-height: 75vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      padding: 40px 20px;
-      background:
-        linear-gradient(#0009, #000b),
-        url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1600")
-        center/cover;
-    }
+nav {
+  display: flex;
+  gap: 28px;
+}
 
-    .hero h1 {
-      font-size: clamp(40px, 7vw, 75px);
-      margin-bottom: 20px;
-    }
+nav a {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 14px;
+}
 
-    .hero p {
-      color: #ccc;
-      font-size: 18px;
-      margin-bottom: 30px;
-    }
+nav a:hover { color: white; }
 
-    .button {
-      background: white;
-      color: black;
-      padding: 15px 30px;
-      text-decoration: none;
-      font-weight: bold;
-      border-radius: 4px;
-    }
+.hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  padding: 80px 10%;
+  background:
+    linear-gradient(90deg, #080808 5%, #080808bb 60%, #08080822),
+    url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
+}
 
-    section {
-      padding: 75px 8%;
-      text-align: center;
-    }
+.hero-content { max-width: 650px; }
 
-    section h2 {
-      font-size: 34px;
-      margin-bottom: 35px;
-    }
+.eyebrow {
+  color: #aaa;
+  letter-spacing: 5px;
+  font-size: 12px;
+  font-weight: bold;
+}
 
-    .services {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-    }
+h1 {
+  font-size: clamp(55px, 9vw, 100px);
+  line-height: 1;
+  margin: 25px 0;
+}
 
-    .service {
-      background: #202020;
-      padding: 35px 20px;
-      border: 1px solid #383838;
-      border-radius: 8px;
-    }
+.hero p {
+  color: #ccc;
+  font-size: 18px;
+  max-width: 480px;
+}
 
-    .service h3 {
-      margin-bottom: 15px;
-    }
+.btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background: white;
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 30px;
+  transition: .3s;
+}
 
-    .service p {
-      color: #bbb;
-      line-height: 1.6;
-    }
+.btn:hover {
+  background: #bbb;
+  transform: translateY(-3px);
+}
 
-    .contact {
-      background: #191919;
-    }
+section { padding: 90px 10%; }
 
-    footer {
-      padding: 25px;
-      text-align: center;
-      color: #888;
-      background: #080808;
-    }
+.section-heading {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
 
-    @media (max-width: 600px) {
-      header {
-        flex-direction: column;
-        gap: 15px;
-      }
+.section-description {
+  color: #999;
+  margin-bottom: 40px;
+}
 
-      nav a {
-        margin: 0 7px;
-      }
-    }
-  </style>
+.services {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.service {
+  background: #151515;
+  border: 1px solid #292929;
+  transition: .3s;
+  overflow: hidden;
+}
+
+.service:hover { transform: translateY(-5px); }
+
+.service img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.service-content { padding: 25px; }
+
+.service h3 {
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.service p { color: #aaa; }
+
+.why {
+  background: #111;
+  text-align: center;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  margin-top: 45px;
+}
+
+.feature {
+  padding: 25px;
+  border: 1px solid #333;
+}
+
+.feature h3 { margin-bottom: 12px; }
+.feature p { color: #999; }
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.contact {
+  background: #111;
+  text-align: center;
+}
+
+.contact p {
+  color: #aaa;
+  margin-top: 15px;
+}
+
+.contact-details {
+  max-width: 500px;
+  margin: 35px auto 0;
+  border: 1px solid #333;
+  padding: 25px;
+  color: #aaa;
+}
+
+.template-note {
+  text-align: center;
+  padding: 12px;
+  color: #888;
+  background: #161616;
+  font-size: 12px;
+}
+
+footer {
+  padding: 30px;
+  text-align: center;
+  color: #777;
+  border-top: 1px solid #292929;
+  font-size: 13px;
+}
+
+@media(max-width: 750px) {
+  header { padding: 0 5%; }
+  nav { gap: 12px; }
+  nav a { font-size: 12px; }
+  .services, .features { grid-template-columns: 1fr; }
+  .gallery-grid { grid-template-columns: 1fr; }
+  section { padding: 65px 7%; }
+  .hero { min-height: 550px; padding: 60px 7%; }
+  .section-heading { font-size: 34px; }
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <h2>ELITE.</h2>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#services">Services</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+<div class="template-note">
+  DEMONSTRATION WEBSITE TEMPLATE — BUSINESS DETAILS TO BE ADDED
+</div>
 
-  <div class="hero" id="home">
+<header>
+  <div class="logo">ELITE.</div>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#why">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<div class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">PREMIUM CAR DETAILING</div>
     <h1>DRIVE IN STYLE.</h1>
-    <p>Premium car detailing. Exceptional attention to detail.</p>
-    <a href="#services" class="button">EXPLORE SERVICES</a>
+    <p>
+      Every detail matters. Explore premium vehicle
+      detailing services designed to give your car
+      the care and attention it deserves.
+    </p>
+    <a class="btn" href="#services">EXPLORE SERVICES</a>
+  </div>
+</div>
+
+<section id="services">
+  <h2 class="section-heading">OUR SERVICES.</h2>
+  <p class="section-description">
+    Find the right detailing service for your vehicle.
+  </p>
+
+  <div class="services">
+
+    <article class="service">
+      <img
+        src="https://images.unsplash.com/photo-1607860108855-64b2f7e7c5c9?auto=format&fit=crop&w=900&q=85"
+        alt="Car exterior detailing">
+      <div class="service-content">
+        <h3>Exterior Detailing</h3>
+        <p>
+          Professional exterior cleaning and finishing,
+          with attention to every detail.
+        </p>
+      </div>
+    </article>
+
+    <article class="service">
+      <img
+        src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85"
+        alt="Luxury vehicle">
+      <div class="service-content">
+        <h3>Interior Detailing</h3>
+        <p>
+          Detailed interior cleaning and fresh finishes
+          for a comfortable driving experience.
+        </p>
+      </div>
+    </article>
+
+    <article class="service">
+      <img
+        src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=85"
+        alt="Car detailing">
+      <div class="service-content">
+        <h3>Full Detailing</h3>
+        <p>
+          A complete interior and exterior detailing
+          package for your vehicle.
+        </p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section id="gallery">
+  <h2 class="section-heading">THE DETAIL.</h2>
+  <p class="section-description">
+    A visual showcase of automotive style.
+  </p>
+
+  <div class="gallery-grid">
+    <img
+      src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1000&q=85"
+      alt="Car photography">
+    <img
+      src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=85"
+      alt="Sports car photography">
+    <img
+      src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1000&q=85"
+      alt="Automotive photography">
+    <img
+      src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1000&q=85"
+      alt="Performance car">
+  </div>
+</section>
+
+<section class="why" id="why">
+  <h2 class="section-heading">WHY CHOOSE US?</h2>
+  <p class="section-description">
+    The values behind a premium detailing experience.
+  </p>
+
+  <div class="features">
+    <div class="feature">
+      <h3>Attention to Detail</h3>
+      <p>
+        Every part of your vehicle deserves careful attention.
+      </p>
+    </div>
+
+    <div class="feature">
+      <h3>Quality First</h3>
+      <p>
+        A focus on quality and care throughout the process.
+      </p>
+    </div>
+
+    <div class="feature">
+      <h3>Customer Focus</h3>
+      <p>
+        Clear communication and a professional experience.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="section-heading">LET'S TALK.</h2>
+  <p>
+    Interested in a detailing service?
+    Contact the business to request a quote.
+  </p>
+
+  <div class="contact-details">
+    <p>Phone: [Add business phone]</p>
+    <p>Email: [Add business email]</p>
+    <p>Location: [Add business location]</p>
+    <p>Opening hours: [Add business hours]</p>
   </div>
 
-  <section id="services">
-    <h2>Our Services</h2>
+  <a class="btn" href="mailto:YOUR-EMAIL@example.com?subject=Car%20Detailing%20Enquiry">
+    REQUEST A QUOTE
+  </a>
+</section>
 
-    <div class="services">
+</main>
 
-      <div class="service">
-        <h3>Exterior Detailing</h3>
-        <p>Professional exterior cleaning and finishing.</p>
-      </div>
-
-      <div class="service">
-        <h3>Interior Detailing</h3>
-        <p>Detailed interior cleaning and fresh finishes.</p>
-      </div>
-
-      <div class="service">
-        <h3>Full Detailing</h3>
-        <p>A complete interior and exterior detailing package.</p>
-      </div>
-
-    </div>
-  </section>
-
-  <section class="contact" id="contact">
-    <h2>Contact Us</h2>
-    <p>Interested in our services?</p>
-    <br>
-    <a href="mailto:example@email.com" class="button">
-      EMAIL US
-    </a>
-  </section>
-
-  <footer>
-    © 2026 Elite Auto Detailing | Demonstration Website
-  </footer>
+<footer>
+  ELITE. · DEMONSTRATION WEBSITE TEMPLATE
+</footer>
 
 </body>
 </html>
